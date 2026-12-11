@@ -1,0 +1,31 @@
+{
+  "id": "katalyse.context.intake",
+  "version": "1.0.0-draft.1",
+  "class": "command",
+  "description": "Request a scoped knowledge cycle from the project owner; no transfer of project authority.",
+  "source_systems": [
+    "konnaxion"
+  ],
+  "target_systems": [
+    "katalyse"
+  ],
+  "target_capability": "knowledge-cycle-intake",
+  "payload_schema": "payload.schema.json",
+  "authority": {
+    "required": true,
+    "accepted_kinds": [
+      "project-work-mandate"
+    ]
+  },
+  "artifacts": {},
+  "delivery": {
+    "durability": "durable",
+    "idempotency": "required",
+    "ordering": "subject"
+  },
+  "response": {
+    "acceptance_receipt": "required",
+    "final_receipt": "required",
+    "outcome_events": []
+  }
+}

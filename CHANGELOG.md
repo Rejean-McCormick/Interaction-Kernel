@@ -53,3 +53,10 @@
 - Orgo IntegrationOperation/Signal mapping reference adapter.
 - DaaT pinned Kristal consumer lock and verification.
 - kOA-Linux RuntimePackActivationPort reference boundary.
+
+## 2026-12-11 — Katalyse contract candidates
+
+- Three draft.1 versioned profiles, closed payload schemas, opt-in Python
+  reference validation and receipt binding, negative and replay fixtures.
+- Existing active index, adopted locks, protocol and other profile bytes
+  unchanged. Live consumer adoption and qualification remain pending.

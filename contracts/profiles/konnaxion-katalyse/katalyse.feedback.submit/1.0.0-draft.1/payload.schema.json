@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://interaction-kernel.dev/profiles/katalyse.feedback.submit/1.0.0-draft.1/payload.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "universe": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]{0,99}$"
+        },
+        "world": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]{0,99}$"
+        },
+        "release_id": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "project_id": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]{0,19}$"
+        }
+      },
+      "required": [
+        "universe",
+        "world",
+        "release_id",
+        "project_id"
+      ]
+    },
+    "context_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "proposal_interaction_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^(?!.*://)[A-Za-z0-9][A-Za-z0-9._:/-]{0,199}$"
+    },
+    "proposal_fingerprint": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "projection_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "destination": {
+      "enum": [
+        "konstruct",
+        "stockage",
+        "kompendio"
+      ]
+    },
+    "decision_ref": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^(?!.*://)[A-Za-z0-9][A-Za-z0-9._:/-]{0,199}$"
+    },
+    "decision_digest": {
+      "type": "string",
+      "pattern": "^sha256:[a-f0-9]{64}$"
+    },
+    "decision": {
+      "enum": [
+        "accepted",
+        "rejected",
+        "changes_requested"
+      ]
+    },
+    "owner_receipt_ref": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^(?!.*://)[A-Za-z0-9][A-Za-z0-9._:/-]{0,199}$"
+    }
+  },
+  "required": [
+    "scope",
+    "context_digest",
+    "proposal_interaction_id",
+    "proposal_fingerprint",
+    "projection_digest",
+    "destination",
+    "decision_ref",
+    "decision_digest",
+    "decision",
+    "owner_receipt_ref"
+  ]
+}

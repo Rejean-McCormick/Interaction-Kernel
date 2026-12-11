@@ -493,6 +493,84 @@
       "declared_sources": [],
       "declared_targets": [],
       "copies": []
+    },
+    {
+      "id": "ik.profile:katalyse.context.intake/1.0.0-draft.1",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.0.0-draft.1",
+      "state": "NOT_IN_ACTIVE_INDEX",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/konnaxion-katalyse/katalyse.context.intake/1.0.0-draft.1/profile.json",
+          "sha256": "ad5454f814083e6b01fbd20087dfc767674db11ea583e800e05c7ca87c3c510e"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/konnaxion-katalyse/katalyse.context.intake/1.0.0-draft.1/payload.schema.json",
+          "sha256": "6d72cb68314b6a57bb021e6f5385dd92ac970876c9b85fa000810917141df014"
+        }
+      ],
+      "declared_sources": [
+        "konnaxion"
+      ],
+      "declared_targets": [
+        "katalyse"
+      ],
+      "copies": []
+    },
+    {
+      "id": "ik.profile:katalyse.return.submit/1.0.0-draft.1",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.0.0-draft.1",
+      "state": "NOT_IN_ACTIVE_INDEX",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/konnaxion-katalyse/katalyse.return.submit/1.0.0-draft.1/profile.json",
+          "sha256": "83dcac01bf8077aa42c17871cd3144815f4cd28ed825f29773c9dc4ae177cdd1"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/konnaxion-katalyse/katalyse.return.submit/1.0.0-draft.1/payload.schema.json",
+          "sha256": "4e600dfa7e6846ce9c5fbe9d9dc81dd5671c06dcf85a68bc401240d95de14828"
+        }
+      ],
+      "declared_sources": [
+        "katalyse"
+      ],
+      "declared_targets": [
+        "konnaxion"
+      ],
+      "copies": []
+    },
+    {
+      "id": "ik.profile:katalyse.feedback.submit/1.0.0-draft.1",
+      "owner": "Rejean-McCormick/Interaction-Kernel",
+      "family": "INTERNAL_INTERACTION",
+      "version": "1.0.0-draft.1",
+      "state": "NOT_IN_ACTIVE_INDEX",
+      "files": [
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/konnaxion-katalyse/katalyse.feedback.submit/1.0.0-draft.1/profile.json",
+          "sha256": "0fa891f9f76a6d0b93005b5b8bfd22db22a6951df7a1fc35916d19060ed73c0a"
+        },
+        {
+          "repo": "Rejean-McCormick/Interaction-Kernel",
+          "path": "contracts/profiles/konnaxion-katalyse/katalyse.feedback.submit/1.0.0-draft.1/payload.schema.json",
+          "sha256": "30292f27b4b24fd5e942505c24ca4e2cc09eaf826e8a8f62182826d906202b88"
+        }
+      ],
+      "declared_sources": [
+        "konnaxion"
+      ],
+      "declared_targets": [
+        "katalyse"
+      ],
+      "copies": []
     }
   ]
 }

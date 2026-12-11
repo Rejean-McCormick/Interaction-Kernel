@@ -1,0 +1,31 @@
+{
+  "id": "katalyse.feedback.submit",
+  "version": "1.0.0-draft.1",
+  "class": "command",
+  "description": "Record an owner decision on a previously submitted exact proposal; does not authorize a successor.",
+  "source_systems": [
+    "konnaxion"
+  ],
+  "target_systems": [
+    "katalyse"
+  ],
+  "target_capability": "knowledge-cycle-feedback",
+  "payload_schema": "payload.schema.json",
+  "authority": {
+    "required": true,
+    "accepted_kinds": [
+      "project-feedback-mandate"
+    ]
+  },
+  "artifacts": {},
+  "delivery": {
+    "durability": "durable",
+    "idempotency": "required",
+    "ordering": "subject"
+  },
+  "response": {
+    "acceptance_receipt": "required",
+    "final_receipt": "required",
+    "outcome_events": []
+  }
+}

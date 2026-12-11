@@ -1,0 +1,31 @@
+{
+  "id": "katalyse.return.submit",
+  "version": "1.0.0-draft.1",
+  "class": "command",
+  "description": "Submit one reviewed proposal for owner review, not acceptance or execution.",
+  "source_systems": [
+    "katalyse"
+  ],
+  "target_systems": [
+    "konnaxion"
+  ],
+  "target_capability": "knowledge-return-intake",
+  "payload_schema": "payload.schema.json",
+  "authority": {
+    "required": true,
+    "accepted_kinds": [
+      "project-return-mandate"
+    ]
+  },
+  "artifacts": {},
+  "delivery": {
+    "durability": "durable",
+    "idempotency": "required",
+    "ordering": "subject"
+  },
+  "response": {
+    "acceptance_receipt": "required",
+    "final_receipt": "required",
+    "outcome_events": []
+  }
+}

@@ -19,3 +19,5 @@
 
 The cross-system state/artifact boundary is normative: participant operational state remains participant-owned; IK carries commands, queries, events and artifact references; DaaT is the narrow contract-mapping boundary to Kristal/Kristall. See [ADR-IK-05](adrs/ADR-IK-05-operational-state-artifact-boundary.md) and [ADR-IK-07](adrs/ADR-IK-07-daat-kristal-v7-boundary.md).
 
+
+- [Katalyse draft profile contract and activation gates](katalyse-draft-profiles.md) — explicit reference tests, not active admission.

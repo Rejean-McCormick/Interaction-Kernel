@@ -82,3 +82,9 @@ docs/           technical documentation + ADRs
 - Kristal → UCKK publication: UCKK-specific mapping is an IK adapter; canonical Kristal ownership remains upstream, and the kOA Mediatheque may continue to own immutable publication bundle bytes.
 
 See [`docs/`](docs/README.md).
+
+## Katalyse draft integration (2026-12-11)
+
+Three versioned candidate contracts cover scoped cycle intake, reviewed
+proposal return and owner feedback. See [Katalyse draft profiles](docs/katalyse-draft-profiles.md).
+No default profile activation or live owner admission is implied.
