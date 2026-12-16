@@ -21,3 +21,7 @@ The cross-system state/artifact boundary is normative: participant operational s
 
 
 - [Katalyse draft profile contract and activation gates](katalyse-draft-profiles.md) — explicit reference tests, not active admission.
+
+
+<!-- ekoh-cloture-20261215 -->
+- [EkoH/FakePlant — état de qualification du 15 décembre 2026](katalyse-fakeplant-qualification-2026-12-15.md)
