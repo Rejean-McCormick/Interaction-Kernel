@@ -5,7 +5,7 @@
 <!-- kOA Doc Server · Docs IA · lot 02 · rédaction dérivée d’une capture, à valider par le propriétaire -->
 # Navigation IA — interaction_kernel
 
-> **Architecture cible — décision du 28 novembre 2026.** Le socle lexical relève de diK ; DaaT et IK conservent strictement leurs responsabilités de transfert et d’admission. Voir [la nouvelle référence](../../../Daat/docs/DIK_ARCHITECTURE_CIBLE_2026-11-28.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
+> **Architecture cible — décision du 28 novembre 2026.** Le socle lexical relève de diK ; DaaT et IK conservent strictement leurs responsabilités de transfert et d’admission. Voir [la nouvelle référence](https://github.com/Rejean-McCormick/Daat/blob/26c9a03c6fc933a40af2c98113eb5279ab55ea61/docs/DIK_ARCHITECTURE_CIBLE_2026-11-28.md). Le texte historique ci-dessous décrit son contexte d’origine ; il ne doit pas être interprété comme la cible finale. Les contrats effectivement adoptés restent applicables jusqu’à leur révision explicite.
 
 
 **Rôle observé :** Protocoles et implémentations de référence pour échanges typés entre produits autonomes.
